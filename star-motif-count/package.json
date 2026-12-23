@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/jaadugar-star-motif-count",
+  "version": "0.1.0",
+  "description": "Adjust the number of decorative paper stars and moons, with total and proportion.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "star-motif-count.css",
+    "star-motif-count.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git",
+    "directory": "star-motif-count"
+  }
+}
