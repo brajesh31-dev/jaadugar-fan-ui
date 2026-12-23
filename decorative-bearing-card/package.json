@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/jaadugar-decorative-bearing-card",
+  "version": "0.1.0",
+  "description": "Rotate an ornamental compass needle and display the directional label, not real navigation.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "decorative-bearing-card.css",
+    "decorative-bearing-card.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git",
+    "directory": "decorative-bearing-card"
+  }
+}
