@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/jaadugar-felt-symmetry",
+  "version": "0.1.0",
+  "description": "Stamp a decorative symmetrical felt print grid, mirror horizontally and undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "felt-symmetry.css",
+    "felt-symmetry.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git",
+    "directory": "felt-symmetry"
+  }
+}
