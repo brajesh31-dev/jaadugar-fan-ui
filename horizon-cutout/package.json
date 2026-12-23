@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/jaadugar-horizon-cutout",
+  "version": "0.1.0",
+  "description": "Adjust fictional paper horizon heights and compare the difference on a decorative landscape diagram.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "horizon-cutout.css",
+    "horizon-cutout.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git",
+    "directory": "horizon-cutout"
+  }
+}
