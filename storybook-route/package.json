@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/jaadugar-storybook-route",
+  "version": "0.1.0",
+  "description": "Arrange imaginary storybook locations into a route and total invented page distances; not real navigation.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "storybook-route.css",
+    "storybook-route.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git",
+    "directory": "storybook-route"
+  }
+}
