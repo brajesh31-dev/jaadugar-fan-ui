@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/jaadugar-catalog-slips",
+  "version": "0.1.0",
+  "description": "Filter a small fictional manuscript catalog by topic and search titles.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "catalog-slips.css",
+    "catalog-slips.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git",
+    "directory": "catalog-slips"
+  }
+}
