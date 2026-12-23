@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/jaadugar-tea-gathering-list",
+  "version": "0.1.0",
+  "description": "Organize sample peaceful tea gathering stationery and hospitality items with a checklist.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "tea-gathering-list.css",
+    "tea-gathering-list.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git",
+    "directory": "tea-gathering-list"
+  }
+}
