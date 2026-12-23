@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/jaadugar-folio-title-tags",
+  "version": "0.1.0",
+  "description": "Create unique manuscript title tags with category and removal.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "folio-title-tags.css",
+    "folio-title-tags.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git",
+    "directory": "folio-title-tags"
+  }
+}
