@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/jaadugar-scroll-shelves",
+  "version": "0.1.0",
+  "description": "Assign sample scroll types to three named study shelves and show catalog amounts.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "scroll-shelves.css",
+    "scroll-shelves.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git",
+    "directory": "scroll-shelves"
+  }
+}
