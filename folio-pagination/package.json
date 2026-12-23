@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/jaadugar-folio-pagination",
+  "version": "0.1.0",
+  "description": "Jump to a valid sample manuscript page or step through its numbered folios.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "folio-pagination.css",
+    "folio-pagination.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git",
+    "directory": "folio-pagination"
+  }
+}
