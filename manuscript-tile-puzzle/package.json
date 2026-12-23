@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/jaadugar-manuscript-tile-puzzle",
+  "version": "0.1.0",
+  "description": "Swap four decorative numeric manuscript tiles to match the sample sequence.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "manuscript-tile-puzzle.css",
+    "manuscript-tile-puzzle.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git",
+    "directory": "manuscript-tile-puzzle"
+  }
+}
