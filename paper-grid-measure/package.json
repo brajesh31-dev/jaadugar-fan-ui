@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/jaadugar-paper-grid-measure",
+  "version": "0.1.0",
+  "description": "Measure a fictional manuscript rectangle by integer mock units and display its area.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "paper-grid-measure.css",
+    "paper-grid-measure.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git",
+    "directory": "paper-grid-measure"
+  }
+}
