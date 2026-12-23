@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/jaadugar-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional lapis and terracotta steppe manuscript components inspired by Jaadugar: A Witch in Mongolia, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "manuscript-archive",
+    "catalog-slips",
+    "folio-title-tags",
+    "folio-pagination",
+    "book-cover-proof",
+    "study-bookmarks",
+    "scroll-shelves",
+    "cloud-print-count",
+    "star-motif-count",
+    "horizon-cutout",
+    "sky-observation-slips",
+    "paper-grid-measure",
+    "decorative-bearing-card",
+    "felt-swatches",
+    "felt-symmetry",
+    "ribbon-pattern",
+    "folio-border",
+    "manuscript-tile-puzzle",
+    "ornamental-bookplate",
+    "storybook-route",
+    "tea-gathering-list",
+    "journey-day-cards",
+    "story-sequence",
+    "parchment-note",
+    "chapter-index"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "steppe-manuscript",
+    "scholarship",
+    "paper-puzzles",
+    "accessibility"
+  ]
+}
