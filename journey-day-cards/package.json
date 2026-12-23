@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/jaadugar-journey-day-cards",
+  "version": "0.1.0",
+  "description": "Record fictional story itinerary cards with date and label, sort chronologically and delete.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "journey-day-cards.css",
+    "journey-day-cards.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jaadugar-fan-ui.git",
+    "directory": "journey-day-cards"
+  }
+}
