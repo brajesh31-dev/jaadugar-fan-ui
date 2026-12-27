@@ -1,0 +1,71 @@
+{
+  "component": "ornamental-bookplate",
+  "baseline": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "package": "@brajesh31-dev/jaadugar-ornamental-bookplate",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "text": {
+      "tag": "input",
+      "attributes": {
+        "maxlength": "3",
+        "value": "ST"
+      }
+    },
+    "shape": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Circle",
+          "label": "Circle"
+        },
+        {
+          "value": "Diamond",
+          "label": "Diamond"
+        },
+        {
+          "value": "Square",
+          "label": "Square"
+        }
+      ]
+    },
+    "ink": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#476f8f"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "plate": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 240 180",
+        "aria-label": "Decorative manuscript bookplate"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "text": "input: uppercase decorative initials",
+    "shape": "input: choose fixed shape",
+    "ink": "input: shape fill"
+  },
+  "runtime": "ornamental-bookplate.js",
+  "illustration": "assets/ornamental-bookplate.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
