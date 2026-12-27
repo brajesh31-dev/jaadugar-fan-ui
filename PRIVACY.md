@@ -1,0 +1,10 @@
+
+# Privacy and synthetic local records
+
+The 25 source chapters illustrate invented manuscripts, decorative sky/textile patterns and storybook arithmetic. They are not actual archives, user accounts, medical or scientific research, weather service, GPS/navigation or targeting, personal notes service, genuine communications or purchases. Use synthetic name/title/page/day inputs only; do not enter real scholarly records, private notes, actual coordinates, credentials or other personal information.
+
+Each page stores arrays, objects and derived native state in local document closure. Reload or switching gallery preview initializes a separate document. Gallery filtering only changes visible card set. Manuscript Archive filters index entries but populated pockets remain; Sky Observation Slips stores one sample category per day and filters visible records; Study Bookmarks sorts fictional title/page records; Journey Day Cards sorts synthetic dates; Chapter Index is a local tab list, not actual files. No demonstrated persistent shared backend, account or runtime network endpoint. Hosting can independently log normal HTTP resource requests; review its policies separately.
+
+Study Bookmarks includes user-triggered local sorted JSON (name/page); Parchment Note includes local plain title/body text download. The existing source test cases exercise local state and preview, not exact export content. Do not claim export executed or file verified by this governance audit. Any independently authorized synthetic file test should inspect contents and no transmission, and delete unwanted local file. No real archive, persistence, actual correspondence, publishing, songs, audio or music.
+
+A strict code-only host supplies compatible native markup and synthetic inputs; source includes named illustrative data in held Manuscript Archive only, and no source HTML/art/fixtures or new type declarations in candidate archives. Consumer host changes to storage, analytics, action or communication require separate review. See [Security](SECURITY.md), [Notice](NOTICE.md) and [Architecture](docs/ARCHITECTURE.md).
