@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "component": "manuscript-archive",
+  "baselineCommit": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "source": {
+    "entry": "index.html",
+    "script": "manuscript-archive.js",
+    "style": "manuscript-archive.css",
+    "art": "assets/manuscript-archive.webp",
+    "sha256": {
+      "index.html": "5e91e5486a1c6489e1221f83ecff8e9b6bd000834504bcd693214ecb3f1aca86",
+      "manuscript-archive.js": "0aeaa76d4f97ae8370da551401601f722705d798b549f54ed62841858b831d15",
+      "manuscript-archive.css": "9892f5917235537389e89a01ed54ae55f0ebc1b765f731f23354e5eebfcf84dc",
+      "assets/manuscript-archive.webp": "891172554f38724cc2c53d8c8c789e727a8474be3b58a0309c8a7b480e83572f"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/jaadugar-manuscript-archive",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#motifs",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "motifs",
+        "class": "motifs"
+      }
+    },
+    {
+      "selector": "#pocket",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "pocket"
+      }
+    },
+    {
+      "selector": "#title",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "title",
+        "maxlength": "40",
+        "value": "Evening manuscript"
+      }
+    },
+    {
+      "selector": "#place",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "place"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#filter",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "filter"
+      }
+    },
+    {
+      "selector": "#sort",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "sort"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#motifs",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "motifs",
+        "class": "motifs"
+      }
+    },
+    {
+      "selector": "#pockets",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "pockets",
+        "class": "pockets"
+      }
+    },
+    {
+      "selector": "#index",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "index",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Fixed named franchise roster with four illustrated types, three local pockets. Choose motif, pocket and trimmed title; placing replaces target and snapshots full pocket state, duplicate title allowed. Filter/sort affect index only; occupancy unchanged, Undo restores most recent placement regardless filter. Selection restores focus. Source uses fixed CSS portrait WebP and named franchise runtime, held source-only. No actual persons, records or archive."
+}
