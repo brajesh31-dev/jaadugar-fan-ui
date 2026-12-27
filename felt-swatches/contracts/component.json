@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "component": "felt-swatches",
+  "baselineCommit": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "source": {
+    "entry": "index.html",
+    "script": "felt-swatches.js",
+    "style": "felt-swatches.css",
+    "art": "assets/felt-swatches.webp",
+    "sha256": {
+      "index.html": "ec195a7c5ac4f00b12a4a2d05931a790c54cd5aba99d5e0ad3c540a81164419f",
+      "felt-swatches.js": "e60c0a448552501cb0d280bffcaea0f9f6a69124cfa23818ffc7ee6e9bebe304",
+      "felt-swatches.css": "879bd7e6635b9fb36042d44e70446dbc1d7cbbb062553211f3ddfd325535cd96",
+      "assets/felt-swatches.webp": "4e51c2f752ffcf66b16ed10f028afe81ad3d6ca662c7f9a9b92959e01576dd92"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/jaadugar-felt-swatches",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#a",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "a",
+        "type": "color",
+        "value": "#476f8f"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "b",
+        "type": "color",
+        "value": "#b36746"
+      }
+    },
+    {
+      "selector": "#c",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "c",
+        "type": "color",
+        "value": "#d0ab66"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#swatches",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "swatches",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Three native color wells redraw three swatch cards with uppercase hex and matching border color. Distinct count uses Set of current color strings. Equal colors reduce count but never remove card. No physical dye/material guidance or export."
+}
