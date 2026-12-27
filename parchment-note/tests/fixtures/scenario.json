@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "component": "parchment-note",
+  "scenario": "Source-specific Parchment Note native DOM transitions",
+  "initial": [
+    {
+      "kind": "count",
+      "selector": "#body",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#summary",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "Paper note"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#title",
+          "expected": "Paper note"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "A small card."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "13 CHARS"
+        },
+        {
+          "kind": "text",
+          "selector": "#body",
+          "expected": "A small card."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "Paper\nCard"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 CHARS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CHARS"
+        },
+        {
+          "kind": "text",
+          "selector": "#body",
+          "expected": ""
+        }
+      ]
+    }
+  ]
+}
