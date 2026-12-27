@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/jaadugar-chapter-index",
   "version": "0.1.0",
+  "private": true,
   "description": "Manage local storybook chapter tabs with add, select and remove actions.",
   "license": "MIT",
   "files": [
