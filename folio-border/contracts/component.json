@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "component": "folio-border",
+  "baselineCommit": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "source": {
+    "entry": "index.html",
+    "script": "folio-border.js",
+    "style": "folio-border.css",
+    "art": "assets/folio-border.webp",
+    "sha256": {
+      "index.html": "0141d3743515c75315e07523804c886c6010359f9985c0f67fa75aac2dfb5160",
+      "folio-border.js": "ffe9a2321ff55b08e5ab3c04c41983fd7e14e8231b1a5f830cd39dcf5f425988",
+      "folio-border.css": "879bd7e6635b9fb36042d44e70446dbc1d7cbbb062553211f3ddfd325535cd96",
+      "assets/folio-border.webp": "c8a5ac94e965ca34ec15ab58cd705255d9806b2bdab0c9c77313a92df400c222"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/jaadugar-folio-border",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#width",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "width",
+        "type": "range",
+        "min": "1",
+        "max": "12",
+        "value": "4"
+      }
+    },
+    {
+      "selector": "#style",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "style"
+      }
+    },
+    {
+      "selector": "#ink",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "ink",
+        "type": "color",
+        "value": "#d0ab66"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#proof",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "proof",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Thickness 1–12, style double/solid/dashed and ink set inline CSS border shorthand. Summary width/style uppercased, not color. Decorative CSS proof only, no physical printing specifications."
+}
