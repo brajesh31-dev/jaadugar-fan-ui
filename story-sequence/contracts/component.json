@@ -1,0 +1,45 @@
+{
+  "component": "story-sequence",
+  "baseline": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "package": "@brajesh31-dev/jaadugar-story-sequence",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "check": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "story": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "check": "click: compare current toy order",
+    "reset": "click: restore initial permutation"
+  },
+  "runtime": "story-sequence.js",
+  "illustration": "assets/story-sequence.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
