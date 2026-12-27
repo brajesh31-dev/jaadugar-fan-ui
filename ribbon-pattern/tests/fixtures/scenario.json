@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "component": "ribbon-pattern",
+  "scenario": "Source-specific Ribbon Pattern native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 DIAMOND MOTIFS"
+    },
+    {
+      "kind": "count",
+      "selector": "#ribbon span",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pattern",
+        "value": "Dots"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 DOTS MOTIFS"
+        },
+        {
+          "kind": "text",
+          "selector": "#ribbon span:first-child",
+          "expected": "\u25cf"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "9"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9 DOTS MOTIFS"
+        },
+        {
+          "kind": "count",
+          "selector": "#ribbon span",
+          "expected": 9
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pattern",
+        "value": "Stripe"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9 STRIPE MOTIFS"
+        },
+        {
+          "kind": "text",
+          "selector": "#ribbon span:first-child",
+          "expected": "\u25a5"
+        }
+      ]
+    }
+  ]
+}
