@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/jaadugar-manuscript-archive",
   "version": "0.1.0",
+  "private": true,
   "description": "Place four illustrated folio types in a three-pocket catalog, label entries and filter or sort by title and topic. Each placement updates the actual portrait index with undo.",
   "license": "MIT",
   "files": [
