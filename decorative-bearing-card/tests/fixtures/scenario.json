@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "decorative-bearing-card",
+  "scenario": "Mock range changes ornamental SVG orientation and associated fictional direction label. No actual bearing, navigation, targeting, route, compass data or practical use. No recording/export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#dir",
+      "expected": "N · 0°"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "90"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#dir",
+          "expected": "E · 90°"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "180"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#dir",
+          "expected": "S · 180°"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#dir",
+          "expected": "N · 0°"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
