@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "component": "catalog-slips",
+  "baselineCommit": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "source": {
+    "entry": "index.html",
+    "script": "catalog-slips.js",
+    "style": "catalog-slips.css",
+    "art": "assets/catalog-slips.webp",
+    "sha256": {
+      "index.html": "fa9dcf4ca5d8c7993e2aac229d3d76ae2c82ca75c1a47c1b65550b28eff262b0",
+      "catalog-slips.js": "15f31d51bc80d976caf22322ec5513d43d877ded99a9a9f8a0eeb011a3e18beb",
+      "catalog-slips.css": "879bd7e6635b9fb36042d44e70446dbc1d7cbbb062553211f3ddfd325535cd96",
+      "assets/catalog-slips.webp": "c06d4d9dbf3710bdec5983f87396538851caad1320daea51f7e5f79e118b8f62"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/jaadugar-catalog-slips",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#search",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "search",
+        "type": "search"
+      }
+    },
+    {
+      "selector": "#topic",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "topic"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#catalog",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "catalog",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed fictional tuples, title/category/code. Search lowercases but does not trim, matches title only (not category/code); category combines with AND. All clears topic restriction, not search. Result preserves original order; zero matches valid. No real archive search."
+}
