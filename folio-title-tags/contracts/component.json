@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "component": "folio-title-tags",
+  "baselineCommit": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "source": {
+    "entry": "index.html",
+    "script": "folio-title-tags.js",
+    "style": "folio-title-tags.css",
+    "art": "assets/folio-title-tags.webp",
+    "sha256": {
+      "index.html": "e7c20aad5488a653a73856c13b4885ce809bd12f2f43160c451cff98188c2a70",
+      "folio-title-tags.js": "e28d62a102a6ba20e859c16158d403c68842b2a12b3a75f453f29471d085cf29",
+      "folio-title-tags.css": "8d02c7bf4cd3f2c99a8c04dbb3346f3568328ae763e4b59e4a2602c26c442e1a",
+      "assets/folio-title-tags.webp": "1e7f96afba195a25a4c57417ba820f6a22eb6d87785584a1857b2ee280b0e959"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/jaadugar-folio-title-tags",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#title",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "title",
+        "value": "Cloud notes",
+        "maxlength": "40"
+      }
+    },
+    {
+      "selector": "#category",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "category"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#tags",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tags",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tags",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tags",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Title trimmed and case-insensitive duplicate rejected. Valid Add stores selected category/title in insertion order, updates status Tag added; Remove splices current index, previous status can persist. No file export or actual catalog records."
+}
