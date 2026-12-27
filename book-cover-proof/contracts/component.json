@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "component": "book-cover-proof",
+  "baselineCommit": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "source": {
+    "entry": "index.html",
+    "script": "book-cover-proof.js",
+    "style": "book-cover-proof.css",
+    "art": "assets/book-cover-proof.webp",
+    "sha256": {
+      "index.html": "1508d0c99d6fc9dffe01b3a77b9fcdd531e5bf37c544bab599dc575cff70b1c4",
+      "book-cover-proof.js": "43abe55256538f306d8662543228e08ea9665e1bca5d299f8fcfbdc37c16337d",
+      "book-cover-proof.css": "d7c4d0c14b7c064c6b266b91c42c1f70b5d83cbc9200c7f8e9046ef035e176fe",
+      "assets/book-cover-proof.webp": "85dc445be77633ec144889aef2da8f6a428c57e0b7a543e7a4e32ce417977711"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/jaadugar-book-cover-proof",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#title",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "title",
+        "value": "Sky manuscript",
+        "maxlength": "50"
+      }
+    },
+    {
+      "selector": "#ink",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "ink",
+        "type": "color",
+        "value": "#476f8f"
+      }
+    },
+    {
+      "selector": "#trim",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "trim",
+        "type": "color",
+        "value": "#d0ab66"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#heading",
+      "domType": "HTMLHeadingElement",
+      "markupAttributes": {
+        "id": "heading"
+      }
+    },
+    {
+      "selector": "#cover",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "cover",
+        "class": "cover"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Title mirrored literally via textContent, cover ink updates background, trim sets borderColor only (not border style or thickness). Summary is JS string length including spaces, not grapheme count. Empty title valid. No print file, real book production or official mark."
+}
