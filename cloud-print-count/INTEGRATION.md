@@ -1,8 +1,8 @@
 # Integrating Cloud Print Count
 
-Proposed strict v0.1.0 exact original JS/CSS plus metadata/software license only. Excludes HTML, artwork, neutral substitutes, source-only types, examples, fixtures and media. Compatible authorized host markup required; actual publication pending, public npm deferred.
+Verified GitHub strict v0.1.0 exact original JS/CSS plus metadata/software license only. Excludes HTML, artwork, neutral substitutes, source-only types, examples, fixtures and media. Compatible authorized host markup required; GitHub package and named release verified; public npm deferred.
 
-Only after actual publication, visibility and authentication are verified:
+With appropriate GitHub Packages authentication, install the verified version:
 
 ```sh
 npm install @brajesh31-dev/jaadugar-cloud-print-count@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
