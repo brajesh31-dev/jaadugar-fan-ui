@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "component": "sky-observation-slips",
+  "scenario": "Source-specific Sky Observation Slips native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 DAYS"
+    },
+    {
+      "kind": "count",
+      "selector": "#days .card",
+      "expected": 0
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#record"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 DAYS"
+        },
+        {
+          "kind": "text",
+          "selector": "#days .card",
+          "expected": "Monday \u00b7 Clear"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sky",
+        "value": "Cloudy"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 DAYS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#record"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 DAYS"
+        },
+        {
+          "kind": "text",
+          "selector": "#days .card",
+          "expected": "Monday \u00b7 Cloudy"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#day",
+        "value": "Tuesday"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 DAYS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#record"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 DAYS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#filter",
+        "value": "Clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 DAYS"
+        },
+        {
+          "kind": "count",
+          "selector": "#days .card",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#filter",
+        "value": "Cloudy"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 DAYS"
+        }
+      ]
+    }
+  ]
+}
