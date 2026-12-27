@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "component": "journey-day-cards",
+  "baselineCommit": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "source": {
+    "entry": "index.html",
+    "script": "journey-day-cards.js",
+    "style": "journey-day-cards.css",
+    "art": "assets/journey-day-cards.webp",
+    "sha256": {
+      "index.html": "cae70702b6f96c0f5b227e98f5e93fb9644a65e8bfcf739690a6daaa21360257",
+      "journey-day-cards.js": "0fbe9bb79f23c392b156c1f2adbb9b564dd7d31c13d987f162fba7ec5ef1d27d",
+      "journey-day-cards.css": "879bd7e6635b9fb36042d44e70446dbc1d7cbbb062553211f3ddfd325535cd96",
+      "assets/journey-day-cards.webp": "471fdb5444d044d97e15b6e0708477c2c9d7cede50c4a60cfbde76a45d715696"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/jaadugar-journey-day-cards",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "name",
+        "maxlength": "40",
+        "value": "Reading on the steppe"
+      }
+    },
+    {
+      "selector": "#date",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "date",
+        "type": "date",
+        "value": "2026-07-10"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#days",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "days",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#days",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "days",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Record requires trimmed nonempty name and date; appends object, sorted lexically by ISO date. Equal dates and duplicate names allowed, input values retained. Remove targets object identity; invalid silently adds nothing. Fictional story labels only, no actual itinerary/date booking."
+}
