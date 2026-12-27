@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "folio-border",
+  "scenario": "Thickness 1–12, style double/solid/dashed and ink set inline CSS border shorthand. Summary width/style uppercased, not color. Decorative CSS proof only, no physical printing specifications.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 PX · DOUBLE"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 PX · DOUBLE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#style",
+        "value": "dashed"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 PX · DASHED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ink",
+        "value": "#123456"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 PX · DASHED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
