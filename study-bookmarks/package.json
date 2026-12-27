@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/jaadugar-study-bookmarks",
   "version": "0.1.0",
+  "private": true,
   "description": "Add sample study bookmarks with page number, sort ascending, remove or export.",
   "license": "MIT",
   "files": [
