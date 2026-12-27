@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/jaadugar-ribbon-pattern",
   "version": "0.1.0",
+  "private": true,
   "description": "Choose repeating manuscript-edge decorative ribbon motifs and count their tiles.",
   "license": "MIT",
   "files": [
