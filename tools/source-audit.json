@@ -1,0 +1,1162 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "repo": "brajesh31-dev/jaadugar-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "9feef43b9fbc6bd69c3619ce5f749d7b8f0bbfb1321baa657a1d8bcec9efae7c",
+  "umbrellaBaseName": "jaadugar-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "manuscript-archive",
+      "reasons": [
+        "CSS references excluded fan artwork assets/manuscript-archive.webp; JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "manuscript-archive/manuscript-archive.js": "0aeaa76d4f97ae8370da551401601f722705d798b549f54ed62841858b831d15",
+        "manuscript-archive/manuscript-archive.css": "9892f5917235537389e89a01ed54ae55f0ebc1b765f731f23354e5eebfcf84dc"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "book-cover-proof",
+      "baseName": "jaadugar-book-cover-proof",
+      "description": "Preview a sample book cover with editable title, background color and actual border color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cover",
+          "element": "div"
+        },
+        {
+          "id": "heading",
+          "element": "h2"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Sky manuscript",
+          "maxlength": "50"
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#476f8f"
+        },
+        {
+          "id": "trim",
+          "element": "input",
+          "type": "color",
+          "value": "#d0ab66"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "book-cover-proof/book-cover-proof.js": "43abe55256538f306d8662543228e08ea9665e1bca5d299f8fcfbdc37c16337d",
+        "book-cover-proof/book-cover-proof.css": "d7c4d0c14b7c064c6b266b91c42c1f70b5d83cbc9200c7f8e9046ef035e176fe"
+      }
+    },
+    {
+      "slug": "catalog-slips",
+      "baseName": "jaadugar-catalog-slips",
+      "description": "Filter a small fictional manuscript catalog by topic and search titles.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "catalog",
+          "element": "div"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "topic",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Sky"
+            },
+            {
+              "value": "Textile"
+            },
+            {
+              "value": "Story"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "catalog-slips/catalog-slips.js": "15f31d51bc80d976caf22322ec5513d43d877ded99a9a9f8a0eeb011a3e18beb",
+        "catalog-slips/catalog-slips.css": "879bd7e6635b9fb36042d44e70446dbc1d7cbbb062553211f3ddfd325535cd96"
+      }
+    },
+    {
+      "slug": "chapter-index",
+      "baseName": "jaadugar-chapter-index",
+      "description": "Manage local storybook chapter tabs with add, select and remove actions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tabs",
+          "element": "div"
+        },
+        {
+          "id": "chapter",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Evening study",
+          "maxlength": "40"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "remove",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "chapter-index/chapter-index.js": "2435229cc1135f41f10eb36ceb569720c31994d18db4a5f87a4c47820cc1ed3e",
+        "chapter-index/chapter-index.css": "fd7d58fc2b53e3d35881a901c9839874d003044abd2cd57f86c9063628003719"
+      }
+    },
+    {
+      "slug": "cloud-print-count",
+      "baseName": "jaadugar-cloud-print-count",
+      "description": "Tally three invented decorative cloud print categories and show proportional counts; not weather advice.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "clouds",
+          "element": "div"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "Round"
+            },
+            {
+              "value": "Layered"
+            },
+            {
+              "value": "Wispy"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "cloud-print-count/cloud-print-count.js": "2d49ec38367cc0b3c30b748338018c334ec480cf1652a781a7ca5d0854d3badd",
+        "cloud-print-count/cloud-print-count.css": "8d02c7bf4cd3f2c99a8c04dbb3346f3568328ae763e4b59e4a2602c26c442e1a"
+      }
+    },
+    {
+      "slug": "decorative-bearing-card",
+      "baseName": "jaadugar-decorative-bearing-card",
+      "description": "Rotate an ornamental compass needle and display the directional label, not real navigation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "dial",
+          "element": "svg",
+          "viewbox": "0 0 240 240",
+          "aria-label": "Decorative compass print"
+        },
+        {
+          "id": "dir",
+          "element": "p"
+        },
+        {
+          "id": "angle",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "359"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "decorative-bearing-card/decorative-bearing-card.js": "3719ce9ea965f4b2dd23ac9dad65e043a6c99b78aea5315428c966c1eacfe0fd",
+        "decorative-bearing-card/decorative-bearing-card.css": "8d02c7bf4cd3f2c99a8c04dbb3346f3568328ae763e4b59e4a2602c26c442e1a"
+      }
+    },
+    {
+      "slug": "felt-swatches",
+      "baseName": "jaadugar-felt-swatches",
+      "description": "Compare three decorative textile colors and count distinct selected swatches.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "swatches",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#476f8f"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#b36746"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "color",
+          "value": "#d0ab66"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "felt-swatches/felt-swatches.js": "e60c0a448552501cb0d280bffcaea0f9f6a69124cfa23818ffc7ee6e9bebe304",
+        "felt-swatches/felt-swatches.css": "879bd7e6635b9fb36042d44e70446dbc1d7cbbb062553211f3ddfd325535cd96"
+      }
+    },
+    {
+      "slug": "felt-symmetry",
+      "baseName": "jaadugar-felt-symmetry",
+      "description": "Stamp a decorative symmetrical felt print grid, mirror horizontally and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "felt",
+          "element": "div"
+        },
+        {
+          "id": "shade",
+          "element": "select",
+          "options": [
+            {
+              "value": "Lapis"
+            },
+            {
+              "value": "Terracotta"
+            },
+            {
+              "value": "Gold"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "felt-symmetry/felt-symmetry.js": "a977fb24681f4de1e9d356c75bd08919c9f9da920ee78f566e26553ec6e26dbb",
+        "felt-symmetry/felt-symmetry.css": "877c69b82717989f9c5f7a7c4c8406b4f64175180b37582e9521ceff4d79273c"
+      }
+    },
+    {
+      "slug": "folio-border",
+      "baseName": "jaadugar-folio-border",
+      "description": "Adjust decorative manuscript border ink, thickness and CSS style.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "proof",
+          "element": "div"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "1",
+          "max": "12"
+        },
+        {
+          "id": "style",
+          "element": "select",
+          "options": [
+            {
+              "value": "double"
+            },
+            {
+              "value": "solid"
+            },
+            {
+              "value": "dashed"
+            }
+          ]
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#d0ab66"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "folio-border/folio-border.js": "ffe9a2321ff55b08e5ab3c04c41983fd7e14e8231b1a5f830cd39dcf5f425988",
+        "folio-border/folio-border.css": "879bd7e6635b9fb36042d44e70446dbc1d7cbbb062553211f3ddfd325535cd96"
+      }
+    },
+    {
+      "slug": "folio-pagination",
+      "baseName": "jaadugar-folio-pagination",
+      "description": "Jump to a valid sample manuscript page or step through its numbered folios.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "page",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "input",
+          "type": "number",
+          "value": "24",
+          "min": "1",
+          "max": "200"
+        },
+        {
+          "id": "jump",
+          "element": "input",
+          "type": "number",
+          "value": "1",
+          "min": "1",
+          "max": "200"
+        },
+        {
+          "id": "go",
+          "element": "button"
+        },
+        {
+          "id": "prev",
+          "element": "button"
+        },
+        {
+          "id": "next",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "folio-pagination/folio-pagination.js": "0a5c667a9cddd88e6ec28218af2893b2ec0a8468072dd843078e489d4be664bd",
+        "folio-pagination/folio-pagination.css": "879bd7e6635b9fb36042d44e70446dbc1d7cbbb062553211f3ddfd325535cd96"
+      }
+    },
+    {
+      "slug": "folio-title-tags",
+      "baseName": "jaadugar-folio-title-tags",
+      "description": "Create unique manuscript title tags with category and removal.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tags",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Cloud notes",
+          "maxlength": "40"
+        },
+        {
+          "id": "category",
+          "element": "select",
+          "options": [
+            {
+              "value": "Sky"
+            },
+            {
+              "value": "Story"
+            },
+            {
+              "value": "Textile"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "folio-title-tags/folio-title-tags.js": "e28d62a102a6ba20e859c16158d403c68842b2a12b3a75f453f29471d085cf29",
+        "folio-title-tags/folio-title-tags.css": "8d02c7bf4cd3f2c99a8c04dbb3346f3568328ae763e4b59e4a2602c26c442e1a"
+      }
+    },
+    {
+      "slug": "horizon-cutout",
+      "baseName": "jaadugar-horizon-cutout",
+      "description": "Adjust fictional paper horizon heights and compare the difference on a decorative landscape diagram.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "horizon",
+          "element": "svg",
+          "viewbox": "0 0 240 160",
+          "aria-label": "Decorative paper hills"
+        },
+        {
+          "id": "diff",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "40",
+          "min": "10",
+          "max": "100"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "65",
+          "min": "10",
+          "max": "100"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "horizon-cutout/horizon-cutout.js": "ca48493f088cefaeada139b3d135ddcbbfeda16b282a8b52c10a08ea381188be",
+        "horizon-cutout/horizon-cutout.css": "fd7d58fc2b53e3d35881a901c9839874d003044abd2cd57f86c9063628003719"
+      }
+    },
+    {
+      "slug": "journey-day-cards",
+      "baseName": "jaadugar-journey-day-cards",
+      "description": "Record fictional story itinerary cards with date and label, sort chronologically and delete.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "days",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Reading on the steppe",
+          "maxlength": "40"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-07-10"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "journey-day-cards/journey-day-cards.js": "0fbe9bb79f23c392b156c1f2adbb9b564dd7d31c13d987f162fba7ec5ef1d27d",
+        "journey-day-cards/journey-day-cards.css": "879bd7e6635b9fb36042d44e70446dbc1d7cbbb062553211f3ddfd325535cd96"
+      }
+    },
+    {
+      "slug": "manuscript-tile-puzzle",
+      "baseName": "jaadugar-manuscript-tile-puzzle",
+      "description": "Swap four decorative numeric manuscript tiles to match the sample sequence.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tiles",
+          "element": "div"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "manuscript-tile-puzzle/manuscript-tile-puzzle.js": "0214b307dc78d288e70593f5843be3e13009fb96dca4f97b9db79444816e6e70",
+        "manuscript-tile-puzzle/manuscript-tile-puzzle.css": "ef993db5e235006ed2640dd393e32701e1081e2ec59855f1c9c87a76f5b06532"
+      }
+    },
+    {
+      "slug": "ornamental-bookplate",
+      "baseName": "jaadugar-ornamental-bookplate",
+      "description": "Compose a fictional bookplate with customizable title, geometric emblem and ink.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "plate",
+          "element": "svg",
+          "viewbox": "0 0 240 180",
+          "aria-label": "Decorative manuscript bookplate"
+        },
+        {
+          "id": "text",
+          "element": "input",
+          "value": "ST",
+          "maxlength": "3"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "Circle"
+            },
+            {
+              "value": "Diamond"
+            },
+            {
+              "value": "Square"
+            }
+          ]
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#476f8f"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ornamental-bookplate/ornamental-bookplate.js": "d1b155deebf1e8e38177e1955a6666684bae191835c9a84255feef89298d6879",
+        "ornamental-bookplate/ornamental-bookplate.css": "879bd7e6635b9fb36042d44e70446dbc1d7cbbb062553211f3ddfd325535cd96"
+      }
+    },
+    {
+      "slug": "paper-grid-measure",
+      "baseName": "jaadugar-paper-grid-measure",
+      "description": "Measure a fictional manuscript rectangle by integer mock units and display its area.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "grid",
+          "element": "svg",
+          "viewbox": "0 0 240 200",
+          "aria-label": "Decorative paper measurement grid"
+        },
+        {
+          "id": "area",
+          "element": "p"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "1",
+          "max": "10"
+        },
+        {
+          "id": "height",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "8"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-grid-measure/paper-grid-measure.js": "d385a387a0f7724c407f600c04a21348ddc68248b0850c14ab61a456eaea6a3a",
+        "paper-grid-measure/paper-grid-measure.css": "879bd7e6635b9fb36042d44e70446dbc1d7cbbb062553211f3ddfd325535cd96"
+      }
+    },
+    {
+      "slug": "parchment-note",
+      "baseName": "jaadugar-parchment-note",
+      "description": "Compose an original fictional note with live title and text rendering and local export.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "note",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "h2"
+        },
+        {
+          "id": "body",
+          "element": "p"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "A story for tomorrow",
+          "maxlength": "50"
+        },
+        {
+          "id": "text",
+          "element": "textarea",
+          "maxlength": "300",
+          "value": "A cloud crossed the evening sky."
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "parchment-note/parchment-note.js": "3171dd432fa227685dd9367302381c2410d6498410f32477d01956b19663a432",
+        "parchment-note/parchment-note.css": "7fb0d95e19318570ded91d38e06f563f24914a4d12466159f8c271cda6bc32dd"
+      }
+    },
+    {
+      "slug": "ribbon-pattern",
+      "baseName": "jaadugar-ribbon-pattern",
+      "description": "Choose repeating manuscript-edge decorative ribbon motifs and count their tiles.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ribbon",
+          "element": "div"
+        },
+        {
+          "id": "pattern",
+          "element": "select",
+          "options": [
+            {
+              "value": "Diamond"
+            },
+            {
+              "value": "Dots"
+            },
+            {
+              "value": "Stripe"
+            }
+          ]
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "2",
+          "max": "12"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ribbon-pattern/ribbon-pattern.js": "ff5ca844264634e9da16a89ff378b059482ee168c22a65b25466ea0c05a35dc8",
+        "ribbon-pattern/ribbon-pattern.css": "46c55aa694931e302dac27fa2b5ec253066a09b09fb6cc36ea74e439c416cb99"
+      }
+    },
+    {
+      "slug": "scroll-shelves",
+      "baseName": "jaadugar-scroll-shelves",
+      "description": "Assign sample scroll types to three named study shelves and show catalog amounts.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "shelves",
+          "element": "div"
+        },
+        {
+          "id": "topic",
+          "element": "select",
+          "options": [
+            {
+              "value": "Sky"
+            },
+            {
+              "value": "Patterns"
+            },
+            {
+              "value": "Stories"
+            }
+          ]
+        },
+        {
+          "id": "shelf",
+          "element": "select",
+          "options": [
+            {
+              "value": "Top"
+            },
+            {
+              "value": "Middle"
+            },
+            {
+              "value": "Lower"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "scroll-shelves/scroll-shelves.js": "5b455f3cb0c6dcf1ed02c921c51b19ff483d61bf846cc3393b560393aeaaee06",
+        "scroll-shelves/scroll-shelves.css": "879bd7e6635b9fb36042d44e70446dbc1d7cbbb062553211f3ddfd325535cd96"
+      }
+    },
+    {
+      "slug": "sky-observation-slips",
+      "baseName": "jaadugar-sky-observation-slips",
+      "description": "Record invented daily sky observations and filter by condition, not actual weather.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "days",
+          "element": "div"
+        },
+        {
+          "id": "day",
+          "element": "select",
+          "options": [
+            {
+              "value": "Monday"
+            },
+            {
+              "value": "Tuesday"
+            },
+            {
+              "value": "Wednesday"
+            },
+            {
+              "value": "Thursday"
+            }
+          ]
+        },
+        {
+          "id": "sky",
+          "element": "select",
+          "options": [
+            {
+              "value": "Clear"
+            },
+            {
+              "value": "Cloudy"
+            },
+            {
+              "value": "Overcast"
+            }
+          ]
+        },
+        {
+          "id": "record",
+          "element": "button"
+        },
+        {
+          "id": "filter",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Clear"
+            },
+            {
+              "value": "Cloudy"
+            },
+            {
+              "value": "Overcast"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "sky-observation-slips/sky-observation-slips.js": "354377f08624c93f6340b1f51e4e9f88cadb6b97c5ea76436173a98d19494291",
+        "sky-observation-slips/sky-observation-slips.css": "fd7d58fc2b53e3d35881a901c9839874d003044abd2cd57f86c9063628003719"
+      }
+    },
+    {
+      "slug": "star-motif-count",
+      "baseName": "jaadugar-star-motif-count",
+      "description": "Adjust the number of decorative paper stars and moons, with total and proportion.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sky",
+          "element": "div"
+        },
+        {
+          "id": "stars",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "0",
+          "max": "12"
+        },
+        {
+          "id": "moons",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "0",
+          "max": "12"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "star-motif-count/star-motif-count.js": "52f285b596c57decb9eb69a7b8b7da9c1e35f90ed5f3a1bca2891f400ef97eb9",
+        "star-motif-count/star-motif-count.css": "aa559b09fef16f0bbc7cff59c11498e4adc88c3ccd99d478a323efb52bc0b8f7"
+      }
+    },
+    {
+      "slug": "story-sequence",
+      "baseName": "jaadugar-story-sequence",
+      "description": "Order four peaceful fictional story captions and validate their narrative sequence.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "story",
+          "element": "div"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "story-sequence/story-sequence.js": "5f4b484d13c538c0e525a2d0b34fcd9937ba4b7630aa56a14d866da4b30f1542",
+        "story-sequence/story-sequence.css": "8d02c7bf4cd3f2c99a8c04dbb3346f3568328ae763e4b59e4a2602c26c442e1a"
+      }
+    },
+    {
+      "slug": "storybook-route",
+      "baseName": "jaadugar-storybook-route",
+      "description": "Arrange imaginary storybook locations into a route and total invented page distances; not real navigation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "route",
+          "element": "div"
+        },
+        {
+          "id": "place",
+          "element": "select",
+          "options": [
+            {
+              "value": "Garden"
+            },
+            {
+              "value": "Yurt"
+            },
+            {
+              "value": "Library"
+            },
+            {
+              "value": "Meadow"
+            }
+          ]
+        },
+        {
+          "id": "units",
+          "element": "input",
+          "type": "number",
+          "value": "5",
+          "min": "1",
+          "max": "20"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "storybook-route/storybook-route.js": "4c1d47394e8e18ff3f79969a68fb2cbf5bcf62e6cc016e19ba46649ceed579ae",
+        "storybook-route/storybook-route.css": "fd7d58fc2b53e3d35881a901c9839874d003044abd2cd57f86c9063628003719"
+      }
+    },
+    {
+      "slug": "study-bookmarks",
+      "baseName": "jaadugar-study-bookmarks",
+      "description": "Add sample study bookmarks with page number, sort ascending, remove or export.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bookmarks",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Sky study",
+          "maxlength": "40"
+        },
+        {
+          "id": "page",
+          "element": "input",
+          "type": "number",
+          "value": "12",
+          "min": "1",
+          "max": "200"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "study-bookmarks/study-bookmarks.js": "cb81e07e7dc8356123158a0ab48fed582f54bd17b5427f809448829e8618533a",
+        "study-bookmarks/study-bookmarks.css": "fd7d58fc2b53e3d35881a901c9839874d003044abd2cd57f86c9063628003719"
+      }
+    },
+    {
+      "slug": "tea-gathering-list",
+      "baseName": "jaadugar-tea-gathering-list",
+      "description": "Organize sample peaceful tea gathering stationery and hospitality items with a checklist.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "items",
+          "element": "div"
+        },
+        {
+          "id": "progress",
+          "element": "progress",
+          "value": "0",
+          "max": "1"
+        },
+        {
+          "id": "item",
+          "element": "input",
+          "value": "Manuscript",
+          "maxlength": "40"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tea-gathering-list/tea-gathering-list.js": "606ab29eada62a26a5e701a863762e97e20fcedfc3b7340dd9b5e6628f5077fb",
+        "tea-gathering-list/tea-gathering-list.css": "fd7d58fc2b53e3d35881a901c9839874d003044abd2cd57f86c9063628003719"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Generated docs cover benign fictional folios, crafts, decorative geometry, manually entered sky labels, mock story units and sample print counts. Decorative Bearing Card is not navigation; no real science/weather/engineering or harmful guidance. Book Cover Proof description corrects original manifest border style to actual border color without source modification. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
