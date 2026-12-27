@@ -1,0 +1,45 @@
+{
+  "component": "manuscript-tile-puzzle",
+  "baseline": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "package": "@brajesh31-dev/jaadugar-manuscript-tile-puzzle",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "check": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "tiles": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "check": "click: compare current numeric order",
+    "reset": "click: restore initial puzzle/clear verdict"
+  },
+  "runtime": "manuscript-tile-puzzle.js",
+  "illustration": "assets/manuscript-tile-puzzle.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
