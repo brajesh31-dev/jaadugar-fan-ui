@@ -35,35 +35,35 @@ Lapis, terracotta and parchment evoke an illustrated fictional manuscript folio.
 
 ## Components
 
-The catalogue retains all 25 original source chapters and 26 existing artwork references. Proposed package identities are conditional only; held Manuscript Archive remains in original illustrated source.
+The catalogue retains all 25 original source chapters and 26 existing artwork references. Verified public GitHub package identities are listed below; held Manuscript Archive remains in original illustrated source.
 
-| Chapter | Source and existing illustration | Local behavior | Proposed strict v0.1.0 |
+| Chapter | Source and existing illustration | Local behavior | Verified GitHub strict v0.1.0 |
 |---|---|---|---|
 | Scholarship | ![Existing Manuscript Archive illustration](manuscript-archive/assets/manuscript-archive.webp) [Manuscript Archive](manuscript-archive/) | Place four illustrated folio types in a three-pocket catalog, label entries and filter or sort by title and topic. Each placement updates the actual portrait index with undo. | Source-only (fixed WebP/named runtime) |
-| Scholarship | ![Existing Catalog Slips illustration](catalog-slips/assets/catalog-slips.webp) [Catalog Slips](catalog-slips/) | Filter a small fictional manuscript catalog by topic and search titles. | @brajesh31-dev/jaadugar-catalog-slips@0.1.0 candidate |
-| Scholarship | ![Existing Folio Title Tags illustration](folio-title-tags/assets/folio-title-tags.webp) [Folio Title Tags](folio-title-tags/) | Create unique manuscript title tags with category and removal. | @brajesh31-dev/jaadugar-folio-title-tags@0.1.0 candidate |
-| Scholarship | ![Existing Folio Pagination illustration](folio-pagination/assets/folio-pagination.webp) [Folio Pagination](folio-pagination/) | Jump to a valid sample manuscript page or step through its numbered folios. | @brajesh31-dev/jaadugar-folio-pagination@0.1.0 candidate |
-| Scholarship | ![Existing Book Cover Proof illustration](book-cover-proof/assets/book-cover-proof.webp) [Book Cover Proof](book-cover-proof/) | Edit sample cover title, actual background ink and border color (not border style). | @brajesh31-dev/jaadugar-book-cover-proof@0.1.0 candidate |
-| Scholarship | ![Existing Study Bookmarks illustration](study-bookmarks/assets/study-bookmarks.webp) [Study Bookmarks](study-bookmarks/) | Add sample study bookmarks with page number, sort ascending, remove or export. | @brajesh31-dev/jaadugar-study-bookmarks@0.1.0 candidate |
-| Scholarship | ![Existing Scroll Shelves illustration](scroll-shelves/assets/scroll-shelves.webp) [Scroll Shelves](scroll-shelves/) | Assign sample scroll types to three named study shelves and show catalog amounts. | @brajesh31-dev/jaadugar-scroll-shelves@0.1.0 candidate |
-| Sky & arithmetic | ![Existing Cloud Print Count illustration](cloud-print-count/assets/cloud-print-count.webp) [Cloud Print Count](cloud-print-count/) | Tally three invented decorative cloud print categories and show proportional counts; not weather advice. | @brajesh31-dev/jaadugar-cloud-print-count@0.1.0 candidate |
-| Sky & arithmetic | ![Existing Star Motif Count illustration](star-motif-count/assets/star-motif-count.webp) [Star Motif Count](star-motif-count/) | Adjust the number of decorative paper stars and moons, with total and proportion. | @brajesh31-dev/jaadugar-star-motif-count@0.1.0 candidate |
-| Sky & arithmetic | ![Existing Horizon Cutout illustration](horizon-cutout/assets/horizon-cutout.webp) [Horizon Cutout](horizon-cutout/) | Adjust fictional paper horizon heights and compare the difference on a decorative landscape diagram. | @brajesh31-dev/jaadugar-horizon-cutout@0.1.0 candidate |
-| Sky & arithmetic | ![Existing Sky Observation Slips illustration](sky-observation-slips/assets/sky-observation-slips.webp) [Sky Observation Slips](sky-observation-slips/) | Record invented daily sky observations and filter by condition, not actual weather. | @brajesh31-dev/jaadugar-sky-observation-slips@0.1.0 candidate |
-| Sky & arithmetic | ![Existing Paper Grid Measure illustration](paper-grid-measure/assets/paper-grid-measure.webp) [Paper Grid Measure](paper-grid-measure/) | Measure a fictional manuscript rectangle by integer mock units and display its area. | @brajesh31-dev/jaadugar-paper-grid-measure@0.1.0 candidate |
-| Sky & arithmetic | ![Existing Decorative Bearing Card illustration](decorative-bearing-card/assets/decorative-bearing-card.webp) [Decorative Bearing Card](decorative-bearing-card/) | Rotate an ornamental compass needle and display the directional label, not real navigation. | @brajesh31-dev/jaadugar-decorative-bearing-card@0.1.0 candidate |
-| Textile & print | ![Existing Felt Swatches illustration](felt-swatches/assets/felt-swatches.webp) [Felt Swatches](felt-swatches/) | Compare three decorative textile colors and count distinct selected swatches. | @brajesh31-dev/jaadugar-felt-swatches@0.1.0 candidate |
-| Textile & print | ![Existing Felt Symmetry illustration](felt-symmetry/assets/felt-symmetry.webp) [Felt Symmetry](felt-symmetry/) | Stamp a decorative symmetrical felt print grid, mirror horizontally and undo. | @brajesh31-dev/jaadugar-felt-symmetry@0.1.0 candidate |
-| Textile & print | ![Existing Ribbon Pattern illustration](ribbon-pattern/assets/ribbon-pattern.webp) [Ribbon Pattern](ribbon-pattern/) | Choose repeating manuscript-edge decorative ribbon motifs and count their tiles. | @brajesh31-dev/jaadugar-ribbon-pattern@0.1.0 candidate |
-| Textile & print | ![Existing Folio Border illustration](folio-border/assets/folio-border.webp) [Folio Border](folio-border/) | Adjust decorative manuscript border ink, thickness and CSS style. | @brajesh31-dev/jaadugar-folio-border@0.1.0 candidate |
-| Textile & print | ![Existing Manuscript Tile Puzzle illustration](manuscript-tile-puzzle/assets/manuscript-tile-puzzle.webp) [Manuscript Tile Puzzle](manuscript-tile-puzzle/) | Swap four decorative numeric manuscript tiles to match the sample sequence. | @brajesh31-dev/jaadugar-manuscript-tile-puzzle@0.1.0 candidate |
-| Textile & print | ![Existing Ornamental Bookplate illustration](ornamental-bookplate/assets/ornamental-bookplate.webp) [Ornamental Bookplate](ornamental-bookplate/) | Compose a fictional bookplate with customizable title, geometric emblem and ink. | @brajesh31-dev/jaadugar-ornamental-bookplate@0.1.0 candidate |
-| Story & travel | ![Existing Storybook Route illustration](storybook-route/assets/storybook-route.webp) [Storybook Route](storybook-route/) | Append fictional storybook place/unit cards, total invented units, undo last; no navigation/reorder. | @brajesh31-dev/jaadugar-storybook-route@0.1.0 candidate |
-| Story & travel | ![Existing Tea Gathering List illustration](tea-gathering-list/assets/tea-gathering-list.webp) [Tea Gathering List](tea-gathering-list/) | Organize sample peaceful tea gathering stationery and hospitality items with a checklist. | @brajesh31-dev/jaadugar-tea-gathering-list@0.1.0 candidate |
-| Story & travel | ![Existing Journey Day Cards illustration](journey-day-cards/assets/journey-day-cards.webp) [Journey Day Cards](journey-day-cards/) | Record fictional story itinerary cards with date and label, sort chronologically and delete. | @brajesh31-dev/jaadugar-journey-day-cards@0.1.0 candidate |
-| Story & travel | ![Existing Story Sequence illustration](story-sequence/assets/story-sequence.webp) [Story Sequence](story-sequence/) | Order four peaceful fictional story captions and validate their narrative sequence. | @brajesh31-dev/jaadugar-story-sequence@0.1.0 candidate |
-| Story & travel | ![Existing Parchment Note illustration](parchment-note/assets/parchment-note.webp) [Parchment Note](parchment-note/) | Compose an original fictional note with live title and text rendering and local export. | @brajesh31-dev/jaadugar-parchment-note@0.1.0 candidate |
-| Story & travel | ![Existing Chapter Index illustration](chapter-index/assets/chapter-index.webp) [Chapter Index](chapter-index/) | Manage local storybook chapter tabs with add, select and remove actions. | @brajesh31-dev/jaadugar-chapter-index@0.1.0 candidate |
+| Scholarship | ![Existing Catalog Slips illustration](catalog-slips/assets/catalog-slips.webp) [Catalog Slips](catalog-slips/) | Filter a small fictional manuscript catalog by topic and search titles. | @brajesh31-dev/jaadugar-catalog-slips@0.1.0 (GitHub verified) |
+| Scholarship | ![Existing Folio Title Tags illustration](folio-title-tags/assets/folio-title-tags.webp) [Folio Title Tags](folio-title-tags/) | Create unique manuscript title tags with category and removal. | @brajesh31-dev/jaadugar-folio-title-tags@0.1.0 (GitHub verified) |
+| Scholarship | ![Existing Folio Pagination illustration](folio-pagination/assets/folio-pagination.webp) [Folio Pagination](folio-pagination/) | Jump to a valid sample manuscript page or step through its numbered folios. | @brajesh31-dev/jaadugar-folio-pagination@0.1.0 (GitHub verified) |
+| Scholarship | ![Existing Book Cover Proof illustration](book-cover-proof/assets/book-cover-proof.webp) [Book Cover Proof](book-cover-proof/) | Edit sample cover title, actual background ink and border color (not border style). | @brajesh31-dev/jaadugar-book-cover-proof@0.1.0 (GitHub verified) |
+| Scholarship | ![Existing Study Bookmarks illustration](study-bookmarks/assets/study-bookmarks.webp) [Study Bookmarks](study-bookmarks/) | Add sample study bookmarks with page number, sort ascending, remove or export. | @brajesh31-dev/jaadugar-study-bookmarks@0.1.0 (GitHub verified) |
+| Scholarship | ![Existing Scroll Shelves illustration](scroll-shelves/assets/scroll-shelves.webp) [Scroll Shelves](scroll-shelves/) | Assign sample scroll types to three named study shelves and show catalog amounts. | @brajesh31-dev/jaadugar-scroll-shelves@0.1.0 (GitHub verified) |
+| Sky & arithmetic | ![Existing Cloud Print Count illustration](cloud-print-count/assets/cloud-print-count.webp) [Cloud Print Count](cloud-print-count/) | Tally three invented decorative cloud print categories and show proportional counts; not weather advice. | @brajesh31-dev/jaadugar-cloud-print-count@0.1.0 (GitHub verified) |
+| Sky & arithmetic | ![Existing Star Motif Count illustration](star-motif-count/assets/star-motif-count.webp) [Star Motif Count](star-motif-count/) | Adjust the number of decorative paper stars and moons, with total and proportion. | @brajesh31-dev/jaadugar-star-motif-count@0.1.0 (GitHub verified) |
+| Sky & arithmetic | ![Existing Horizon Cutout illustration](horizon-cutout/assets/horizon-cutout.webp) [Horizon Cutout](horizon-cutout/) | Adjust fictional paper horizon heights and compare the difference on a decorative landscape diagram. | @brajesh31-dev/jaadugar-horizon-cutout@0.1.0 (GitHub verified) |
+| Sky & arithmetic | ![Existing Sky Observation Slips illustration](sky-observation-slips/assets/sky-observation-slips.webp) [Sky Observation Slips](sky-observation-slips/) | Record invented daily sky observations and filter by condition, not actual weather. | @brajesh31-dev/jaadugar-sky-observation-slips@0.1.0 (GitHub verified) |
+| Sky & arithmetic | ![Existing Paper Grid Measure illustration](paper-grid-measure/assets/paper-grid-measure.webp) [Paper Grid Measure](paper-grid-measure/) | Measure a fictional manuscript rectangle by integer mock units and display its area. | @brajesh31-dev/jaadugar-paper-grid-measure@0.1.0 (GitHub verified) |
+| Sky & arithmetic | ![Existing Decorative Bearing Card illustration](decorative-bearing-card/assets/decorative-bearing-card.webp) [Decorative Bearing Card](decorative-bearing-card/) | Rotate an ornamental compass needle and display the directional label, not real navigation. | @brajesh31-dev/jaadugar-decorative-bearing-card@0.1.0 (GitHub verified) |
+| Textile & print | ![Existing Felt Swatches illustration](felt-swatches/assets/felt-swatches.webp) [Felt Swatches](felt-swatches/) | Compare three decorative textile colors and count distinct selected swatches. | @brajesh31-dev/jaadugar-felt-swatches@0.1.0 (GitHub verified) |
+| Textile & print | ![Existing Felt Symmetry illustration](felt-symmetry/assets/felt-symmetry.webp) [Felt Symmetry](felt-symmetry/) | Stamp a decorative symmetrical felt print grid, mirror horizontally and undo. | @brajesh31-dev/jaadugar-felt-symmetry@0.1.0 (GitHub verified) |
+| Textile & print | ![Existing Ribbon Pattern illustration](ribbon-pattern/assets/ribbon-pattern.webp) [Ribbon Pattern](ribbon-pattern/) | Choose repeating manuscript-edge decorative ribbon motifs and count their tiles. | @brajesh31-dev/jaadugar-ribbon-pattern@0.1.0 (GitHub verified) |
+| Textile & print | ![Existing Folio Border illustration](folio-border/assets/folio-border.webp) [Folio Border](folio-border/) | Adjust decorative manuscript border ink, thickness and CSS style. | @brajesh31-dev/jaadugar-folio-border@0.1.0 (GitHub verified) |
+| Textile & print | ![Existing Manuscript Tile Puzzle illustration](manuscript-tile-puzzle/assets/manuscript-tile-puzzle.webp) [Manuscript Tile Puzzle](manuscript-tile-puzzle/) | Swap four decorative numeric manuscript tiles to match the sample sequence. | @brajesh31-dev/jaadugar-manuscript-tile-puzzle@0.1.0 (GitHub verified) |
+| Textile & print | ![Existing Ornamental Bookplate illustration](ornamental-bookplate/assets/ornamental-bookplate.webp) [Ornamental Bookplate](ornamental-bookplate/) | Compose a fictional bookplate with customizable title, geometric emblem and ink. | @brajesh31-dev/jaadugar-ornamental-bookplate@0.1.0 (GitHub verified) |
+| Story & travel | ![Existing Storybook Route illustration](storybook-route/assets/storybook-route.webp) [Storybook Route](storybook-route/) | Append fictional storybook place/unit cards, total invented units, undo last; no navigation/reorder. | @brajesh31-dev/jaadugar-storybook-route@0.1.0 (GitHub verified) |
+| Story & travel | ![Existing Tea Gathering List illustration](tea-gathering-list/assets/tea-gathering-list.webp) [Tea Gathering List](tea-gathering-list/) | Organize sample peaceful tea gathering stationery and hospitality items with a checklist. | @brajesh31-dev/jaadugar-tea-gathering-list@0.1.0 (GitHub verified) |
+| Story & travel | ![Existing Journey Day Cards illustration](journey-day-cards/assets/journey-day-cards.webp) [Journey Day Cards](journey-day-cards/) | Record fictional story itinerary cards with date and label, sort chronologically and delete. | @brajesh31-dev/jaadugar-journey-day-cards@0.1.0 (GitHub verified) |
+| Story & travel | ![Existing Story Sequence illustration](story-sequence/assets/story-sequence.webp) [Story Sequence](story-sequence/) | Order four peaceful fictional story captions and validate their narrative sequence. | @brajesh31-dev/jaadugar-story-sequence@0.1.0 (GitHub verified) |
+| Story & travel | ![Existing Parchment Note illustration](parchment-note/assets/parchment-note.webp) [Parchment Note](parchment-note/) | Compose an original fictional note with live title and text rendering and local export. | @brajesh31-dev/jaadugar-parchment-note@0.1.0 (GitHub verified) |
+| Story & travel | ![Existing Chapter Index illustration](chapter-index/assets/chapter-index.webp) [Chapter Index](chapter-index/) | Manage local storybook chapter tabs with add, select and remove actions. | @brajesh31-dev/jaadugar-chapter-index@0.1.0 (GitHub verified) |
 
 ## Worked chapter recipes
 
@@ -281,7 +281,7 @@ flowchart TD
   D --> E["Fictional local model"]
   E --> F["Text, CSS or decorative SVG"]
   E --> G["Optional local text/JSON download"]
-  H["Strict candidate archive"] --> I["Actual installed JS/CSS"]
+  H["Strict original-code archive"] --> I["Actual installed JS/CSS"]
   I --> J["Compatible synthetic consumer markup"]
   J --> K["Native state and exact response-byte evidence"]
 ```
@@ -290,13 +290,13 @@ Source artwork is separate from the strict code boundary. Independently authoriz
 
 ## Strict distribution
 
-Audited source baseline 645b058b603531bcff9dc3c484ac0f856ef63849. Original 26 source manifests retain names/version with private guard against accidental publishing. Local source archive test expects illustrated HTML and WebP; it is not the strict original-code candidate gate. No prior release reported in this audited baseline.
+Audited source baseline 645b058b603531bcff9dc3c484ac0f856ef63849. Original 26 source manifests retain names/version with private guard against accidental publishing. Local source archive test expects illustrated HTML and WebP; it is not the strict original-code gate. No prior release reported in this audited baseline.
 
-Proposed strict v0.1.0 includes 24 generic eligible original JS/CSS pairs plus umbrella. Manuscript Archive is held entirely source-only: CSS uses original fixed illustrated atlas and JS embeds named franchise source data. Original gallery hero, other chapters and artworks remain unchanged; no rewriting for eligibility. Individual proposed names @brajesh31-dev/jaadugar-<slug>@0.1.0; umbrella @brajesh31-dev/jaadugar-fan-ui@0.1.0. Three destination/scope forms imply 25 artifacts each, 75 offline variants only when actually built/verified. Public npm staging deferred.
+Verified GitHub strict v0.1.0 includes 24 generic eligible original JS/CSS pairs plus umbrella. Manuscript Archive is held entirely source-only: CSS uses original fixed illustrated atlas and JS embeds named franchise source data. Original gallery hero, other chapters and artworks remain unchanged; no rewriting for eligibility. Verified individual GitHub names @brajesh31-dev/jaadugar-<slug>@0.1.0; umbrella @brajesh31-dev/jaadugar-fan-ui@0.1.0. Three destination/scope forms imply 25 artifacts each, 75 verified offline variants. Public npm staging deferred.
 
-New archive payload exact audited original JS/CSS plus approved code-focused docs/license/necessary metadata only. Exclude HTML, original artwork, neutral SVG replacements, examples, protected names beyond required identity, new source-side types/media/audio/dependency code. No publicly available v0.1.0 asserted.
+New archive payload exact audited original JS/CSS plus approved code-focused docs/license/necessary metadata only. Exclude HTML, original artwork, neutral SVG replacements, examples, protected names beyond required identity, new source-side types/media/audio/dependency code. All 25 public GitHub package versions and named prereleases were verified.
 
-Once an actual reviewed and hashed archive is available, install only in isolated local consumer:
+With the verified release attachment and its checksum, install only in isolated local consumer:
 
     npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
@@ -319,10 +319,20 @@ Native controls and visible focus, text summaries, disabled/pressed states, resp
 | Guide | Purpose |
 |---|---|
 | [Architecture](docs/ARCHITECTURE.md), [Installation](docs/INSTALLATION.md) | Native source/host contract |
-| [Package inventory](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Exact strict candidate scope and independent verification |
+| [Package inventory](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Exact verified code-only scope and independent verification |
 | [Testing](docs/TESTING.md), [Accessibility](docs/ACCESSIBILITY.md) | Native behavior and remaining limits |
 | [Security](SECURITY.md), [Privacy](PRIVACY.md) | Private reports and local data boundaries |
 | [Design](DESIGN.md), [Notice](NOTICE.md), [License](LICENSE) | Original visual and software rights |
 | [Contributing](CONTRIBUTING.md), [Support](SUPPORT.md), [Code of conduct](CODE_OF_CONDUCT.md), [Changelog](CHANGELOG.md) | Meaningful changes and truthful release evidence |
 
 Use fictional local inputs, not actual user data, astronomical or weather forecasts, navigation or targeting. No harmful practical guidance, real correspondence, booking, external action, audio or music.
+
+## Verified release and archive inventory
+
+The [v0.1.0 distribution inventory](docs/STAGING-INVENTORY.md) records 25 verified public GitHub package versions and named prereleases (24 controls plus umbrella) with 75 matching release attachments. Fifty public npm scope-specific archive variants are prepared offline, not submitted. All 26 canonical Pages URLs, sitemap and robots.txt responded HTTP 200.
+
+    npm install @brajesh31-dev/jaadugar-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+
+## Download the verified code-only release without registry sign-in
+
+[Umbrella v0.1.0 exact release](https://github.com/brajesh31-dev/jaadugar-fan-ui/releases/tag/v0.1.0) · [Felt Swatches v0.1.0 exact release](https://github.com/brajesh31-dev/jaadugar-fan-ui/releases/tag/felt-swatches-v0.1.0). Both public archive downloads were freshly fetched without authentication, checksum verified and installed offline in isolated consumer directories. See [download and install commands](docs/INSTALLATION.md#download-a-verified-release-archive-without-registry-sign-in). GitHub Packages requires registry authentication; public npm remains deferred.
