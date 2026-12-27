@@ -1,0 +1,105 @@
+{
+  "component": "sky-observation-slips",
+  "baseline": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "package": "@brajesh31-dev/jaadugar-sky-observation-slips",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "day": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Monday",
+          "label": "Monday"
+        },
+        {
+          "value": "Tuesday",
+          "label": "Tuesday"
+        },
+        {
+          "value": "Wednesday",
+          "label": "Wednesday"
+        },
+        {
+          "value": "Thursday",
+          "label": "Thursday"
+        }
+      ]
+    },
+    "sky": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Clear",
+          "label": "Clear"
+        },
+        {
+          "value": "Cloudy",
+          "label": "Cloudy"
+        },
+        {
+          "value": "Overcast",
+          "label": "Overcast"
+        }
+      ]
+    },
+    "record": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "filter": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "All",
+          "label": "All"
+        },
+        {
+          "value": "Clear",
+          "label": "Clear"
+        },
+        {
+          "value": "Cloudy",
+          "label": "Cloudy"
+        },
+        {
+          "value": "Overcast",
+          "label": "Overcast"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "days": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "day": "read fictional weekday on Record",
+    "sky": "read decorative category on Record",
+    "record": "click: replace key value",
+    "filter": "change: filter visible categories"
+  },
+  "runtime": "sky-observation-slips.js",
+  "illustration": "assets/sky-observation-slips.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
