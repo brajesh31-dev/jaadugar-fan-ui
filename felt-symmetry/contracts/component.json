@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "component": "felt-symmetry",
+  "baselineCommit": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "source": {
+    "entry": "index.html",
+    "script": "felt-symmetry.js",
+    "style": "felt-symmetry.css",
+    "art": "assets/felt-symmetry.webp",
+    "sha256": {
+      "index.html": "09b14e7f685c6589ff6a9541dfe68b4025baf14e23d2980a179ebc6936031098",
+      "felt-symmetry.js": "a977fb24681f4de1e9d356c75bd08919c9f9da920ee78f566e26553ec6e26dbb",
+      "felt-symmetry.css": "877c69b82717989f9c5f7a7c4c8406b4f64175180b37582e9521ceff4d79273c",
+      "assets/felt-symmetry.webp": "77fe8a66a3bd2512ea8c880986f97ae9dc82002bd7596b2310c6077fe267161b"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/jaadugar-felt-symmetry",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#shade",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "shade"
+      }
+    },
+    {
+      "selector": "#mirror",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "mirror",
+        "type": "checkbox",
+        "checked": null
+      }
+    },
+    {
+      "selector": "#felt",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "felt",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#felt",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "felt",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Sixteen stamp cells; every click snapshots, fills selected shade and horizontal counterpart when mirror checked. Toggle applies future stamps only; stamping same color still snapshots. Undo restores previous grid. No erase/export or textile production advice."
+}
