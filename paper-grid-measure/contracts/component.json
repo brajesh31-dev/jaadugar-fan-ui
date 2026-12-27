@@ -1,0 +1,62 @@
+{
+  "component": "paper-grid-measure",
+  "baseline": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "package": "@brajesh31-dev/jaadugar-paper-grid-measure",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "width": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "10",
+        "value": "5"
+      }
+    },
+    "height": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "8",
+        "value": "3"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "grid": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 240 200",
+        "aria-label": "Decorative paper measurement grid"
+      }
+    },
+    "area": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "width": "input: choose horizontal toy cell count",
+    "height": "input: choose vertical toy cell count"
+  },
+  "runtime": "paper-grid-measure.js",
+  "illustration": "assets/paper-grid-measure.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
