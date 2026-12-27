@@ -1,0 +1,63 @@
+{
+  "component": "study-bookmarks",
+  "baseline": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "package": "@brajesh31-dev/jaadugar-study-bookmarks",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "title": {
+      "tag": "input",
+      "attributes": {
+        "value": "Sky study",
+        "maxlength": "40"
+      }
+    },
+    "page": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "1",
+        "max": "200",
+        "value": "12"
+      }
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "export": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "bookmarks": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "title": "read trimmed sample label on Add",
+    "page": "read integer model page",
+    "add": "click: append valid bookmark",
+    "export": "click: local JSON snapshot request"
+  },
+  "runtime": "study-bookmarks.js",
+  "illustration": "assets/study-bookmarks.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
