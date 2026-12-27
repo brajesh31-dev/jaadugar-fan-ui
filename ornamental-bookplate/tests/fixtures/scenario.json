@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "component": "ornamental-bookplate",
+  "scenario": "Source-specific Ornamental Bookplate native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "CIRCLE \u00b7 ST"
+    },
+    {
+      "kind": "count",
+      "selector": "#plate circle",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#plate rect",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "ab"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CIRCLE \u00b7 AB"
+        },
+        {
+          "kind": "text",
+          "selector": "#plate text",
+          "expected": "AB"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "Diamond"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DIAMOND \u00b7 AB"
+        },
+        {
+          "kind": "count",
+          "selector": "#plate polygon",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "Square"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SQUARE \u00b7 AB"
+        },
+        {
+          "kind": "count",
+          "selector": "#plate rect",
+          "expected": 2
+        }
+      ]
+    }
+  ]
+}
