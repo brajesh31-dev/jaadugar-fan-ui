@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/jaadugar-folio-border",
   "version": "0.1.0",
+  "private": true,
   "description": "Adjust decorative manuscript border ink, thickness and CSS style.",
   "license": "MIT",
   "files": [
