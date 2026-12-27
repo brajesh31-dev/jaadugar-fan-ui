@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "manuscript-archive",
+  "scenario": "Fixed named franchise roster with four illustrated types, three local pockets. Choose motif, pocket and trimmed title; placing replaces target and snapshots full pocket state, duplicate title allowed. Filter/sort affect index only; occupancy unchanged, Undo restores most recent placement regardless filter. Selection restores focus. Source uses fixed CSS portrait WebP and named franchise runtime, held source-only. No actual persons, records or archive.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/3 FILED · 0 SHOWN"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#place"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/3 FILED · 1 SHOWN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#filter",
+        "value": "Geometry"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/3 FILED · 0 SHOWN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#filter",
+        "value": "All topics"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/3 FILED · 1 SHOWN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/3 FILED · 0 SHOWN"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
