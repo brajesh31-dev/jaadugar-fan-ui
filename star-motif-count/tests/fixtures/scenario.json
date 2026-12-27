@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "component": "star-motif-count",
+  "scenario": "Source-specific Star Motif Count native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "8 MOTIFS \u00b7 63% STARS"
+    },
+    {
+      "kind": "count",
+      "selector": "#sky span",
+      "expected": 8
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#stars",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 MOTIFS \u00b7 0% STARS"
+        },
+        {
+          "kind": "count",
+          "selector": "#sky span",
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#moons",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 MOTIFS \u00b7 0% STARS"
+        },
+        {
+          "kind": "count",
+          "selector": "#sky span",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#stars",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 MOTIFS \u00b7 100% STARS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#moons",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 MOTIFS \u00b7 50% STARS"
+        }
+      ]
+    }
+  ]
+}
