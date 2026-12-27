@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "component": "manuscript-tile-puzzle",
+  "scenario": "Source-specific Manuscript Tile Puzzle native DOM transitions",
+  "initial": [
+    {
+      "kind": "count",
+      "selector": "#tiles button",
+      "expected": 4
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": ""
+    },
+    {
+      "kind": "text",
+      "selector": "#tiles button:first-child",
+      "expected": "2"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TRY AGAIN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#tiles button:first-child",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tiles button:first-child",
+          "expected": "1"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#tiles button:first-child",
+          "name": "aria-pressed",
+          "expected": "false"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#tiles button:nth-child(3)",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles button:nth-child(4)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tiles button:nth-child(3)",
+          "expected": "3"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SOLVED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SOLVED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SOLVED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TRY AGAIN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": ""
+        },
+        {
+          "kind": "text",
+          "selector": "#tiles button:first-child",
+          "expected": "2"
+        }
+      ]
+    }
+  ]
+}
