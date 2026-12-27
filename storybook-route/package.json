@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/jaadugar-storybook-route",
   "version": "0.1.0",
+  "private": true,
   "description": "Arrange imaginary storybook locations into a route and total invented page distances; not real navigation.",
   "license": "MIT",
   "files": [
