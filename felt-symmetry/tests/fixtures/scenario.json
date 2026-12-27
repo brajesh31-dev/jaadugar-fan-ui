@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "felt-symmetry",
+  "scenario": "Sixteen stamp cells; every click snapshots, fills selected shade and horizontal counterpart when mirror checked. Toggle applies future stamps only; stamping same color still snapshots. Undo restores previous grid. No erase/export or textile production advice.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 STAMPS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cell 1 blank"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 STAMPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 STAMPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#mirror",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 STAMPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cell 1 blank"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 STAMPS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
