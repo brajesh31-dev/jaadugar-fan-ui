@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "horizon-cutout",
+  "baselineCommit": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "source": {
+    "entry": "index.html",
+    "script": "horizon-cutout.js",
+    "style": "horizon-cutout.css",
+    "art": "assets/horizon-cutout.webp",
+    "sha256": {
+      "index.html": "1f81004d6622b363d618a15fb3de74c4a209610895a57fee2790e8d2f44182d8",
+      "horizon-cutout.js": "ca48493f088cefaeada139b3d135ddcbbfeda16b282a8b52c10a08ea381188be",
+      "horizon-cutout.css": "fd7d58fc2b53e3d35881a901c9839874d003044abd2cd57f86c9063628003719",
+      "assets/horizon-cutout.webp": "a9da338ccd6c009627cc47faf0ada8416ee7eb1bdd45b6c00321eab1952bcb03"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/jaadugar-horizon-cutout",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#a",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "a",
+        "type": "range",
+        "min": "10",
+        "max": "100",
+        "value": "40"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "b",
+        "type": "range",
+        "min": "10",
+        "max": "100",
+        "value": "65"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#horizon",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "id": "horizon",
+        "viewbox": "0 0 240 160",
+        "aria-label": "Decorative paper hills"
+      }
+    },
+    {
+      "selector": "#diff",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "diff",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Two sliders change decorative hill curve heights and text absolute difference in fictional units. This is ornamental SVG geometry only, no terrain, geography, measured distance, navigation or practical field guidance. No export."
+}
