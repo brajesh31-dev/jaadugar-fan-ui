@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/jaadugar-journey-day-cards",
   "version": "0.1.0",
+  "private": true,
   "description": "Record fictional story itinerary cards with date and label, sort chronologically and delete.",
   "license": "MIT",
   "files": [
