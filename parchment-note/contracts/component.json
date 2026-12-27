@@ -1,0 +1,63 @@
+{
+  "component": "parchment-note",
+  "baseline": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "package": "@brajesh31-dev/jaadugar-parchment-note",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "name": {
+      "tag": "input",
+      "attributes": {
+        "value": "A story for tomorrow",
+        "maxlength": "50"
+      }
+    },
+    "text": {
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "300"
+      }
+    },
+    "export": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "note": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "title": {
+      "tag": "h2",
+      "attributes": {}
+    },
+    "body": {
+      "tag": "p",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "name": "input: mirror note title",
+    "text": "input: mirror body and length",
+    "export": "click: existing local plaintext request"
+  },
+  "runtime": "parchment-note.js",
+  "illustration": "assets/parchment-note.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
