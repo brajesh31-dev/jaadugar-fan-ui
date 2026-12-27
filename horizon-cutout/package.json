@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/jaadugar-horizon-cutout",
   "version": "0.1.0",
+  "private": true,
   "description": "Adjust fictional paper horizon heights and compare the difference on a decorative landscape diagram.",
   "license": "MIT",
   "files": [
