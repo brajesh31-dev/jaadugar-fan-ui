@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/jaadugar-story-sequence",
   "version": "0.1.0",
+  "private": true,
   "description": "Order four peaceful fictional story captions and validate their narrative sequence.",
   "license": "MIT",
   "files": [
