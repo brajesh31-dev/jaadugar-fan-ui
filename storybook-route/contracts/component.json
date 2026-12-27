@@ -1,0 +1,78 @@
+{
+  "component": "storybook-route",
+  "baseline": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "package": "@brajesh31-dev/jaadugar-storybook-route",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "place": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Garden",
+          "label": "Garden"
+        },
+        {
+          "value": "Yurt",
+          "label": "Yurt"
+        },
+        {
+          "value": "Library",
+          "label": "Library"
+        },
+        {
+          "value": "Meadow",
+          "label": "Meadow"
+        }
+      ]
+    },
+    "units": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "1",
+        "max": "20",
+        "value": "5"
+      }
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "route": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "place": "read fictional label on Add",
+    "units": "read whole model units on Add",
+    "add": "click: append valid entry",
+    "undo": "click: pop latest entry"
+  },
+  "runtime": "storybook-route.js",
+  "illustration": "assets/storybook-route.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
