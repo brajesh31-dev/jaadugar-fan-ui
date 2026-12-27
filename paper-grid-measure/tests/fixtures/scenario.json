@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "component": "paper-grid-measure",
+  "scenario": "Source-specific Paper Grid Measure native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#area",
+      "expected": "15 square mock units"
+    },
+    {
+      "kind": "count",
+      "selector": "#grid rect",
+      "expected": 81
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "7"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#area",
+          "expected": "21 square mock units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#height",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#area",
+          "expected": "28 square mock units"
+        },
+        {
+          "kind": "count",
+          "selector": "#grid rect",
+          "expected": 81
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#area",
+          "expected": "4 square mock units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#height",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#area",
+          "expected": "1 square mock units"
+        }
+      ]
+    }
+  ]
+}
