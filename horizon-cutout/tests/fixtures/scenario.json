@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "horizon-cutout",
+  "scenario": "Two sliders change decorative hill curve heights and text absolute difference in fictional units. This is ornamental SVG geometry only, no terrain, geography, measured distance, navigation or practical field guidance. No export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#diff",
+      "expected": "25 mock units apart"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "65"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#diff",
+          "expected": "0 mock units apart"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "50"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#diff",
+          "expected": "15 mock units apart"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "50"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#diff",
+          "expected": "0 mock units apart"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
