@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/jaadugar-folio-pagination",
   "version": "0.1.0",
+  "private": true,
   "description": "Jump to a valid sample manuscript page or step through its numbered folios.",
   "license": "MIT",
   "files": [
