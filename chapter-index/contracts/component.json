@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "component": "chapter-index",
+  "baselineCommit": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "source": {
+    "entry": "index.html",
+    "script": "chapter-index.js",
+    "style": "chapter-index.css",
+    "art": "assets/chapter-index.webp",
+    "sha256": {
+      "index.html": "16cd973f1c3dbefb090827998c9921a571833aa18217568adc63e44ae81c0b93",
+      "chapter-index.js": "2435229cc1135f41f10eb36ceb569720c31994d18db4a5f87a4c47820cc1ed3e",
+      "chapter-index.css": "fd7d58fc2b53e3d35881a901c9839874d003044abd2cd57f86c9063628003719",
+      "assets/chapter-index.webp": "fab41ead54a7297b77e55f4ae7168fd92ece6bdb5209511c740d5857002bba48"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/jaadugar-chapter-index",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "name",
+        "maxlength": "40",
+        "value": "Evening study"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#remove",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "remove"
+      }
+    },
+    {
+      "selector": "#tabs",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tabs",
+        "class": "actions"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tabs",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tabs",
+        "class": "actions"
+      }
+    },
+    {
+      "selector": "#chapter",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "chapter",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Fixed initial Clouds/Felt/Stories, active index zero. Add trims nonempty name, exact case-sensitive uniqueness, appends and selects; Remove splices active, clamps index; empty No chapters. No persistence or external manuscript."
+}
