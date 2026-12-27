@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "component": "decorative-bearing-card",
+  "baselineCommit": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "source": {
+    "entry": "index.html",
+    "script": "decorative-bearing-card.js",
+    "style": "decorative-bearing-card.css",
+    "art": "assets/decorative-bearing-card.webp",
+    "sha256": {
+      "index.html": "9c990144cb7ebef88e01cc0cfa5f1dd47230f80ccc9ca5fa25bd0ac8cb55c5fb",
+      "decorative-bearing-card.js": "3719ce9ea965f4b2dd23ac9dad65e043a6c99b78aea5315428c966c1eacfe0fd",
+      "decorative-bearing-card.css": "8d02c7bf4cd3f2c99a8c04dbb3346f3568328ae763e4b59e4a2602c26c442e1a",
+      "assets/decorative-bearing-card.webp": "cc3405bf214866c0bbe6de5383e9a4279ed5e642b4a2b26ff167bb87fc9fdc72"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/jaadugar-decorative-bearing-card",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#angle",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "angle",
+        "type": "range",
+        "min": "0",
+        "max": "359",
+        "value": "0"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#dial",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "id": "dial",
+        "viewbox": "0 0 240 240",
+        "aria-label": "Decorative compass print"
+      }
+    },
+    {
+      "selector": "#dir",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "dir",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Mock range changes ornamental SVG orientation and associated fictional direction label. No actual bearing, navigation, targeting, route, compass data or practical use. No recording/export."
+}
