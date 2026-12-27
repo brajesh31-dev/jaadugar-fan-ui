@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "component": "chapter-index",
+  "scenario": "Fixed initial Clouds/Felt/Stories, active index zero. Add trims nonempty name, exact case-sensitive uniqueness, appends and selects; Remove splices active, clamps index; empty No chapters. No persistence or external manuscript.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3 CHAPTERS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#chapter",
+          "expected": "Evening study"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 CHAPTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#remove"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#chapter",
+          "expected": "Stories"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Felt"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#chapter",
+          "expected": "Felt"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
