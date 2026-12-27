@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "cloud-print-count",
+  "baselineCommit": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "source": {
+    "entry": "index.html",
+    "script": "cloud-print-count.js",
+    "style": "cloud-print-count.css",
+    "art": "assets/cloud-print-count.webp",
+    "sha256": {
+      "index.html": "482c546df7cfa152545b29bfe826c05c5e30d35ed2a5d7e05a056c23e9b63c99",
+      "cloud-print-count.js": "2d49ec38367cc0b3c30b748338018c334ec480cf1652a781a7ca5d0854d3badd",
+      "cloud-print-count.css": "8d02c7bf4cd3f2c99a8c04dbb3346f3568328ae763e4b59e4a2602c26c442e1a",
+      "assets/cloud-print-count.webp": "b548c391324359c1b9c59f03356e7ab54f611951325f87bc143f46f2b17152ea"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/jaadugar-cloud-print-count",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#shape",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "shape"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#clouds",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "clouds",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Array of three fictional printed cloud-like shapes. Add appends selection, derived counts and progress maximum max(1,total), Undo pops last, disabled empty. Repeated category counts separately. Abstract print patterns only, no actual weather sensing, prediction or meteorological guidance."
+}
