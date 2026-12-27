@@ -1,0 +1,64 @@
+{
+  "component": "ribbon-pattern",
+  "baseline": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "package": "@brajesh31-dev/jaadugar-ribbon-pattern",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "pattern": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Diamond",
+          "label": "Diamond"
+        },
+        {
+          "value": "Dots",
+          "label": "Dots"
+        },
+        {
+          "value": "Stripe",
+          "label": "Stripe"
+        }
+      ]
+    },
+    "count": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "2",
+        "max": "12",
+        "value": "6"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "ribbon": {
+      "tag": "div",
+      "attributes": {
+        "class": "ribbon"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "pattern": "input: choose decorative glyph",
+    "count": "input: number of repeated glyphs"
+  },
+  "runtime": "ribbon-pattern.js",
+  "illustration": "assets/ribbon-pattern.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
