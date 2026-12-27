@@ -1,0 +1,55 @@
+{
+  "component": "star-motif-count",
+  "baseline": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "package": "@brajesh31-dev/jaadugar-star-motif-count",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "stars": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "12",
+        "value": "5"
+      }
+    },
+    "moons": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "12",
+        "value": "3"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "sky": {
+      "tag": "div",
+      "attributes": {
+        "class": "sky"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "stars": "input: decorative star count",
+    "moons": "input: decorative moon count"
+  },
+  "runtime": "star-motif-count.js",
+  "illustration": "assets/star-motif-count.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
