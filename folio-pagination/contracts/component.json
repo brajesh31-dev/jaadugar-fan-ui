@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "component": "folio-pagination",
+  "baselineCommit": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "source": {
+    "entry": "index.html",
+    "script": "folio-pagination.js",
+    "style": "folio-pagination.css",
+    "art": "assets/folio-pagination.webp",
+    "sha256": {
+      "index.html": "ab529649211fa310cb204124e8e591dab7ff4163f43117de8d0cb905084532ee",
+      "folio-pagination.js": "0a5c667a9cddd88e6ec28218af2893b2ec0a8468072dd843078e489d4be664bd",
+      "folio-pagination.css": "879bd7e6635b9fb36042d44e70446dbc1d7cbbb062553211f3ddfd325535cd96",
+      "assets/folio-pagination.webp": "58dc7f7ea616d41729763e1967347105f3f9cf36ef574e1bc7842fa13973934a"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/jaadugar-folio-pagination",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#total",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "total",
+        "type": "number",
+        "min": "1",
+        "max": "200",
+        "value": "24"
+      }
+    },
+    {
+      "selector": "#jump",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "jump",
+        "type": "number",
+        "min": "1",
+        "max": "200",
+        "value": "1"
+      }
+    },
+    {
+      "selector": "#go",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "go"
+      }
+    },
+    {
+      "selector": "#prev",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "prev"
+      }
+    },
+    {
+      "selector": "#next",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "next"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#page",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "page",
+        "class": "paper display"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Total integer1–200; current page bounded above on valid draw. Jump validates integer within total; Prev/Next update closure, disabled at valid bounds. Invalid total only changes page text, leaving previous jump value/nav disabled states stale; if a previously enabled nav is clicked while invalid it can mutate page before next valid draw. Restore valid total before using navigation. Not a real book database."
+}
