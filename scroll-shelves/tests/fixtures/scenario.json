@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "component": "scroll-shelves",
+  "scenario": "Source-specific Scroll Shelves native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 SCROLLS"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    },
+    {
+      "kind": "count",
+      "selector": "#shelves .card",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SCROLLS"
+        },
+        {
+          "kind": "text",
+          "selector": "#shelves .card:first-child p",
+          "expected": "Sky"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#shelves .card:first-child p",
+          "expected": "Sky, Sky"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SCROLLS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shelf",
+        "value": "Lower"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SCROLLS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#topic",
+        "value": "Stories"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SCROLLS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 SCROLLS"
+        },
+        {
+          "kind": "text",
+          "selector": "#shelves .card:last-child p",
+          "expected": "Stories"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#shelves .card:last-child p",
+          "expected": "Empty"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SCROLLS"
+        }
+      ]
+    }
+  ]
+}
