@@ -1,0 +1,83 @@
+{
+  "component": "scroll-shelves",
+  "baseline": "645b058b603531bcff9dc3c484ac0f856ef63849",
+  "package": "@brajesh31-dev/jaadugar-scroll-shelves",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "topic": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Sky",
+          "label": "Sky"
+        },
+        {
+          "value": "Patterns",
+          "label": "Patterns"
+        },
+        {
+          "value": "Stories",
+          "label": "Stories"
+        }
+      ]
+    },
+    "shelf": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Top",
+          "label": "Top"
+        },
+        {
+          "value": "Middle",
+          "label": "Middle"
+        },
+        {
+          "value": "Lower",
+          "label": "Lower"
+        }
+      ]
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "shelves": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "topic": "read topic on File",
+    "shelf": "read selected shelf on File",
+    "add": "click: append local pair",
+    "undo": "click: remove latest addition"
+  },
+  "runtime": "scroll-shelves.js",
+  "illustration": "assets/scroll-shelves.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
